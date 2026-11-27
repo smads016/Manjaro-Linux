@@ -8,7 +8,8 @@ A broad category sample as well as an entity search for “AppImage” tagged po
 
 ### Section 1: Installation / updating / removal is the most frequently appearing problem category for third-party software forum posts, including the following named entities: Firefox, VLC Media, OpenShot, Davinci Resolve and Manjaro Linux
 
-  A sample of 100 of the most recent discussion querents on the Third Party Software Manjaro Linux discussion forum was drawn on September 23, 2026, and ranked by number of replies – see TAB1. The top 10 querents were analyzed to reveal the most frequently appearing problem categories, and which named entities (third party softwares) related to them. The most frequently appearing problem category is installation/updating/removal.
+ A sample of 100 of the most recent discussion querents on the Third Party Software Manjaro Linux discussion forum was drawn on September 23, 2026, and ranked by number of replies – see TAB1. The top 10 querents were analyzed to reveal the most frequently appearing problem categories, and which named entities (third party softwares) related to them. The most frequently appearing problem category is installation/updating/removal.
+ 
 | Sample \# | Topic | Replies | Views | Tags | Named  Entity 1 | Named Entity 2 | Problem |
 | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
 | 49 | Appimage load error (Shotcut) | 38 | 649 |  | Appimage | Shotcut | Loading / startup |
